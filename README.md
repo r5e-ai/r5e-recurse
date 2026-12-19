@@ -1,3 +1,17 @@
+> [!WARNING]
+> **Archived — Superseded by the current Provenance v2 repositories.**
+> This repository preserves an earlier pre-Provenance-v2 release for historical reference and is no longer maintained.
+>
+> For the current open-source r5e protocol, governance gateway, and offline verifiers, see:
+> - **[r5e-ai/r5e-spec](https://github.com/r5e-ai/r5e-spec)** — Core v1 / Provenance v2 kind definitions, wire schemas, and conformance vectors
+> - **[r5e-ai/r5e-gateway](https://github.com/r5e-ai/r5e-gateway)** — Governance gateway (inline Cedar policy enforcement, Provenance v2 chain, admin console, and Explorer)
+> - **[r5e-ai/r5e-endpoint-helper](https://github.com/r5e-ai/r5e-endpoint-helper)** — Local MCP/subprocess Cedar policy gate and endpoint supervisor
+> - **[r5e-ai/r5e-verify-rs](https://github.com/r5e-ai/r5e-verify-rs)** — Clean-room offline Rust and zero-import WebAssembly verifier
+> - **[r5e-ai/r5e-verify-py](https://github.com/r5e-ai/r5e-verify-py)** — Clean-room offline Python verifier
+> - **[explorer.r5e.io](https://explorer.r5e.io)** — Public chain explorer (alpha)
+
+---
+
 # r5e-recurse
 
 > The recursive meta-harness — the r5e protocol's first real extension, and
